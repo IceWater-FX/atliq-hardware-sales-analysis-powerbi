@@ -228,11 +228,6 @@ AI tools accelerated debugging and development.
 
 ------------------------------------------------------------------------
 
-# 📷 Dashboard Preview
-
-(Add screenshot of your dashboard here)
-
-------------------------------------------------------------------------
 
 # 🚀 Project Outcome
 
